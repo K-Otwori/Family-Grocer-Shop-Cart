@@ -5,8 +5,8 @@
 - The Family Grocer Shopping Cart designed to make grocery shopping easier, faster, and more convenient. 
 - It allows customers to browse a variety of grocery products, add items to their shopping cart, adjust quantities, and view the total cost of their purchases.
 ## What I learned
-- Create formulas in excel.
-- Perform calculations.
+- Creating formulas in excel.
+- Performing calculations.
 - Putting in visual styles.
 ## Links
 - ![Shopping Cart](Family_grocer_Screenshot.png)
