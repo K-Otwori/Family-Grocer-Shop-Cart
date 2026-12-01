@@ -8,5 +8,3 @@
 - Create formulas in excel.
 - Perform calculations.
 - Putting in visual styles.
-##Link:
-Family_Grocer_Shop_Cart.xlsx
