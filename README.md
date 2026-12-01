@@ -9,5 +9,5 @@
 - Perform calculations.
 - Putting in visual styles.
 ## Links
-Family_grocer_Screenshot.png
+![Shopping Cart](screenshots/shopping_cart.png)
 https://github.com/K-Otwori/Family-Grocer-Shop-Cart.xlsx/blob/main/Family_Grocer_Shop_Cart.xlsx
